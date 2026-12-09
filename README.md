@@ -54,6 +54,16 @@ The repository contains:
 
 ![Disk Formats Icon Edition](Preview/Colour-Variants-DiskFormat.png)
 
+## FAT16 and FAT32 expansion
+
+The Disk Formats edition now includes **FAT16 and FAT32 in all 12 existing colours**, each as a high-resolution PNG and a ready-to-use ICNS file. The new lettering follows the approved FAT16 green and FAT32 purple examples; the drive shapes come from this edition's existing blank colour templates.
+
+| FAT16 green | FAT32 purple |
+| --- | --- |
+| ![FAT16 green](Disk-Formats-Edition/PNG/FAT16-green.png) | ![FAT32 purple](Disk-Formats-Edition/PNG/FAT32-purple.png) |
+
+Find every colour in [PNG](Disk-Formats-Edition/PNG) and [ICNS](Disk-Formats-Edition/ICNS). The [rebuild instructions and source](Source/FAT16-FAT32/README.md) include the approved letter masks and a script that regenerates all 48 files. The [FAT16/FAT32 release](https://github.com/kgp-macPro/Tahoe-Drive-Icons-Pack/releases/tag/v1.1.0) provides the expansion as a separate download.
+
 ---
 
 # Detailed Icon Editions
@@ -222,7 +232,7 @@ Future expansions could include additional external drive editions, SSD and NVMe
 
 For full reproducibility and further expansion of the icon family, it is strongly recommended to continue working in Pixelmator Pro.
 
-The released production PNGs preserve the layers generated within Pixelmator Pro, which were used throughout the entire icon creation workflow.
+The original production PNGs preserve the layers generated within Pixelmator Pro. The FAT16/FAT32 expansion PNGs are flat, reproducible exports from the included blank templates and letter masks; their complete generation source is in `Source/FAT16-FAT32`.
 
 ---
 
@@ -250,6 +260,9 @@ KGP
 
 AI-assisted template generation:
 OpenAI ChatGPT
+
+FAT16/FAT32 expansion and reproducible build source:
+KGP with OpenAI ChatGPT assistance
 
 ---
 
